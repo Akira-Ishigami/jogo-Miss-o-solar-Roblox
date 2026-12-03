@@ -1,0 +1,6 @@
+# O GitHub mostra só a vitrine do jogo (README e imagens).
+# Os arquivos do jogo e o código ficam apenas neste computador.
+/*
+!/.gitignore
+!/README.md
+!/imagens/
